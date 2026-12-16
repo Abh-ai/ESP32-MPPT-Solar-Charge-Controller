@@ -6,8 +6,6 @@ An ESP32 adjusts the duty cycle of a DC–DC buck converter to track the maximum
 
 ![ESP32 prototype with a solar panel, sensing modules, relays and fan](images/prototype.png)
 
-*Prototype photograph with the bench background retouched.*
-
 ## Why the simulation and hardware differ
 
 The Simulink model studies a solar array capable of delivering kilowatts. We did not have access to an array capable of generating that much power, so we built the prototype with an available **3 W solar panel**. This let us test the sensing and duty-cycle adjustments with a small fan as the load.
